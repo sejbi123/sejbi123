@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="285" viewBox="0 0 1000 285">
+<rect x="1" y="1" width="998" height="283" rx="14" fill="#091321" stroke="#244358"/>
+<text x="23" y="31" fill="#64e5ed" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="start">PUBLIC REPOSITORY SNAPSHOT</text>
+<text x="975" y="31" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="end">GITHUB API</text>
+<rect x="23" y="48" width="310" height="94" rx="9" fill="#0e2031" stroke="#244358"/>
+<text x="40" y="96" fill="#64e5ed" font-family="Arial,sans-serif" font-size="35" font-weight="bold" text-anchor="start">—</text>
+<text x="40" y="123" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Owned repositories</text>
+<rect x="344" y="48" width="310" height="94" rx="9" fill="#0e2031" stroke="#244358"/>
+<text x="361" y="96" fill="#64e5ed" font-family="Arial,sans-serif" font-size="35" font-weight="bold" text-anchor="start">—</text>
+<text x="361" y="123" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Total stars</text>
+<rect x="665" y="48" width="310" height="94" rx="9" fill="#0e2031" stroke="#244358"/>
+<text x="682" y="96" fill="#64e5ed" font-family="Arial,sans-serif" font-size="35" font-weight="bold" text-anchor="start">—</text>
+<text x="682" y="123" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start">Primary languages</text>
+<text x="23" y="188" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="19" font-weight="normal" text-anchor="start">Awaiting the first successful GitHub Actions run.</text>
+<text x="23" y="262" fill="#9ab5ca" font-family="Arial,sans-serif" font-size="14" font-weight="normal" text-anchor="start">No statistics generated yet  |  Public owned non-fork repositories only</text>
+</svg>
