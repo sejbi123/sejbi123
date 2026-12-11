@@ -1,104 +1,33 @@
+<p align="center"><img src="assets/profile-v8/banner.gif" width="100%" alt="Sejbi Koromani — Data Science, Machine Learning and Software Engineering" /></p>
 
+<img src="assets/profile-v8/connect.svg" width="100%" alt="Connect With Me" />
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Sejbi Koromani" />
+  <a href="https://sejbi123.github.io/sejbi123/"><img src="assets/profile-v8/contact-portfolio.svg" width="32%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sejbi-koromani-24ab85337/"><img src="assets/profile-v8/contact-linkedin.svg" width="32%" alt="Linkedin" /></a>
+  <a href="mailto:sejbikoromani@gmail.com"><img src="assets/profile-v8/contact-email.svg" width="32%" alt="Email" /></a>
 </p>
 
-<h3 align="center">Connect With Me</h3>
+<img src="assets/profile-v8/section-01.svg" width="100%" alt="01 — About Me" />
+
+<img src="assets/profile-v8/about.gif" width="100%" alt="Software Engineering student exploring data-driven solutions, machine learning and software design through practical projects and continuous learning." />
+
+<img src="assets/profile-v8/section-02.svg" width="100%" alt="02 — Technical Stack" />
+
+<img src="assets/profile-v8/technical-stack.gif" width="100%" alt="Python, Pandas, NumPy, scikit-learn, Jupyter, Matplotlib; JavaScript, Node.js, SQL; Git, GitHub, VS Code and Linux." />
+
+<img src="assets/profile-v8/section-03.svg" width="100%" alt="03 — Areas of Interest" />
+
+<img src="assets/profile-v8/areas.gif" width="100%" alt="Machine Learning: predictive modeling, classification, clustering. Data Science: exploration, statistics, visualization. AI: intelligent systems. Software Engineering: architecture, design, development. Problem Solving: algorithms and analytical thinking." />
+
+<img src="assets/profile-v8/section-04.svg" width="100%" alt="04 — Learning Journey" />
 
 <p align="center">
-  <a href="https://sejbi123.github.io/sejbi123/">
-    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/sejbi-koromani-24ab85337/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sejbikoromani@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://github.com/sejbi123/holbertonschool-machine_learning"><img src="assets/profile-v8/learning-ml.gif" width="49%" alt="Holberton School — Machine Learning coursework" /></a>
+  <a href="https://github.com/sejbi123/holbertonschool-modern_ai"><img src="assets/profile-v8/learning-ai.gif" width="49%" alt="Holberton School — Modern Artificial Intelligence coursework" /></a>
 </p>
 
-<br>
+<img src="assets/profile-v8/section-05.svg" width="100%" alt="05 — How I Work" />
 
-<img src="assets/section-01.svg" width="100%" alt="01 — About Me" />
+<img src="assets/profile-v8/workflow.gif" width="100%" alt="Explore data, prepare and clean, engineer features, train models, evaluate and improve." />
 
-<img src="assets/about.gif" width="100%" alt="Developer profile and areas of interest" />
-
-<p align="center">
-  Passionate about transforming raw data into meaningful insights,
-  exploring intelligent systems, and building practical software solutions.
-  Driven by curiosity, analytical thinking, and continuous learning.
-</p>
-
-<br>
-
-<img src="assets/section-02.svg" width="100%" alt="02 — Technical Stack" />
-
-<h3 align="center">Data Science & Machine Learning</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="Python and Scikit-learn" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-</p>
-
-<h3 align="center">Software Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs&theme=dark" alt="Software development technologies" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-</p>
-
-<h3 align="center">Development Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Development tools" />
-</p>
-
-<br>
-
-## 03 — Areas of Interest
-
-- **Machine Learning** — Predictive modeling, classification and clustering.
-- **Data Science** — Data exploration, statistical analysis and visualization.
-- **Artificial Intelligence** — Intelligent systems and AI-driven solutions.
-- **Software Engineering** — Software architecture, system design and development.
-- **Problem Solving** — Algorithms, analytical thinking and continuous improvement.
-
-<p align="center">
-  <a href="https://sejbi123.github.io/sejbi123/#projects">
-    <img src="https://img.shields.io/badge/Explore_My_Projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
-  </a>
-</p>
-
-<br>
-
-## 04 — Learning Journey
-
-Continuously developing my technical knowledge through practical projects, experimentation and hands-on learning.
-
-- [Machine Learning Coursework](https://github.com/sejbi123/holbertonschool-machine_learning)
-- [Modern Artificial Intelligence Coursework](https://github.com/sejbi123/holbertonschool-modern_ai)
-
-<br>
-
-## 05 — How I Work
-
-<img src="assets/workflow.gif" width="100%" alt="Data exploration, preprocessing, feature engineering, model training and evaluation" />
-
-<br>
-
----
-
-<h3 align="center">
-  "Turning curiosity into knowledge, data into insights,
-  and ideas into solutions."
-</h3>
-
-<p align="center">
-  <sub>EXPLORE · BUILD · LEARN · IMPROVE</sub>
-</p>
+<img src="assets/profile-v8/quote.gif" width="100%" alt="Turning curiosity into knowledge, data into insights, and ideas into solutions. Explore, build, learn, improve." />
