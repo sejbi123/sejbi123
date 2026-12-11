@@ -1,5 +1,27 @@
-<p align="center"><img src="assets/banner.gif" width="100%" alt="Sejbi Koromani — Data Science, Machine Learning and Software Engineering" /></p>
-<p align="center"><a href="https://github.com/sejbi123?tab=repositories"><img src="assets/nav-repositories.svg" width="43%" alt="Explore repositories" /></a> <a href="https://github.com/sejbi123#contribution-activity"><img src="assets/nav-activity.svg" width="43%" alt="GitHub activity" /></a></p>
+<p align="center">
+  <img src="assets/banner.gif" width="100%" alt="Sejbi Koromani — Data Science, Machine Learning and Software Engineering" />
+</p>
+
+<p align="center">
+  <a href="https://sejbi123.github.io/sejbi123/">
+    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sejbi-koromani-24ab85337/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sejbikoromani@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sejbi123?tab=repositories">
+    <img src="assets/nav-repositories.svg" width="43%" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/sejbi123#contribution-activity">
+    <img src="assets/nav-activity.svg" width="43%" alt="GitHub activity" />
+  </a>
+</p>
 
 <img src="assets/section-01.svg" width="100%" alt="01 — ABOUT ME" />
 
