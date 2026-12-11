@@ -1,0 +1,10 @@
+SEJBI KOROMANI — Interactive Portfolio V6
+
+1. Create public repository sejbi123.github.io (do not delete sejbi123/sejbi123).
+2. Upload index.html, style.css, app.js and optionally .nojekyll to the root of main.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+4. Visit https://sejbi123.github.io once deployed.
+5. Add [Interactive portfolio](https://sejbi123.github.io/) to the profile README.
+
+Local preview: open index.html in your browser; all files must be in the same folder. No build tools or tokens required.
+Public GitHub API calls may fail or be rate limited. Events are a limited public feed, not total contributions; no invented metrics. Project graphics are illustrative. Confirm project links and technical details before sharing.
